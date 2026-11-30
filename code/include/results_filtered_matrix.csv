@@ -1,0 +1,5 @@
+,best_params,MAE,RMSE,R2
+RandomForestRegressor,"{'max_depth': 20, 'max_features': 'log2', 'min_samples_leaf': 2, 'min_samples_split': 10, 'n_estimators': 50}",0.38581957809500345,0.478421450281541,0.6623219703368576
+SVR,"{'C': np.float64(1.0), 'gamma': np.float64(1e-09), 'kernel': 'rbf'}",0.6454526806375533,0.7988811403882377,0.058444648949049216
+GradientBoostingRegressor,"{'learning_rate': 0.01, 'max_depth': 3, 'n_estimators': 100}",0.4331686282030619,0.5099585764199301,0.6163357628737294
+KernelRidge,"{'alpha': np.float64(1e-07), 'gamma': np.float64(1e-10), 'kernel': 'laplacian'}",0.28450291951990325,0.35926595588947163,0.8095795227763732

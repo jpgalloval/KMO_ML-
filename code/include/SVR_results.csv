@@ -1,0 +1,3 @@
+,best_params,MAE,RMSE,R2
+RandomForestRegressor,"{'max_depth': 30, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 2, 'n_estimators': 50}",0.28606689328028073,0.35966217565044634,0.8091592772218525
+SVR,"{'C': 10, 'gamma': 'scale', 'kernel': 'rbf'}",0.6713657128583302,0.8304064572177625,-0.017332581802964375

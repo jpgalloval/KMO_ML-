@@ -1,0 +1,4 @@
+,best_params,MAE,RMSE,R2
+RandomForestRegressor,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}",0.21377297701120437,0.26305889754116163,0.8979089877461836
+SVR,"{'SVR__C': 5, 'SVR__epsilon': 0.1, 'SVR__gamma': 0.001, 'SVR__kernel': 'rbf'}",0.09806910057256149,0.09866496211034143,0.985638247919165
+KernelRidge,"{'KernelRidge__alpha': 0.01, 'KernelRidge__gamma': 0.01, 'KernelRidge__kernel': 'laplacian'}",0.02465604224498487,0.02643052931298808,0.9989693926393731

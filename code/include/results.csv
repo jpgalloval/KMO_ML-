@@ -1,0 +1,2 @@
+,best_params,MAE,RMSE,R2
+KernelRidge,"{'alpha': np.float64(0.1), 'gamma': np.float64(1e-10), 'kernel': 'laplacian'}",0.6842739506848329,0.8199518054133971,0.008122196768128975

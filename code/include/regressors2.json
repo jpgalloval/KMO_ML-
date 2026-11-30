@@ -1,0 +1,30 @@
+{
+    "RandomForestRegressor": {
+        "class_path": "sklearn.ensemble.RandomForestRegressor",
+        "parameters": {
+            "n_estimators": [200, 500],
+            "max_depth": [10, 20, null],
+            "min_samples_leaf": [1, 3, 5]
+        },
+        "scale": 0
+    },
+    "SVR": {
+        "class_path": "sklearn.svm.SVR",
+        "parameters": {
+            "SVR__C": [0.1, 0.5, 1, 5, 10],
+            "SVR__gamma": [0.001, 0.005, 0.01, 0.05],
+            "SVR__epsilon": [0.05, 0.1, 0.2],
+            "SVR__kernel": ["rbf"]
+        },
+        "scale": 1
+    },
+    "KernelRidge": {
+        "class_path": "sklearn.kernel_ridge.KernelRidge",
+        "parameters": {
+            "KernelRidge__kernel": ["laplacian","rbf"],
+            "KernelRidge__alpha": [0.01, 0.1, 1],
+            "KernelRidge__gamma": [0.01, 0.1, 1]
+        },
+        "scale": 1
+    }
+}

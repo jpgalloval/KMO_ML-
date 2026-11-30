@@ -1,0 +1,17 @@
+RESUMO DA VALIDAÇÃO EXTERNA (KENNARD-STONE)
+==================================================
+
+Data/hora da execução: 2026-02-10 09:09:03
+Total de modelos avaliados: 1
+Melhor modelo: XGBRegressor
+Melhor R² (validação externa): 0.080942
+
+DETALHES DOS MODELOS:
+--------------------------------------------------
+
+1. XGBRegressor
+   Status: SUCCESS
+   R² (original): 0.991529
+   R² (validação): 0.080942
+   Diferença R²: -91.84%
+   Tamanho treino/teste: 0/0

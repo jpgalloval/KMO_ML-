@@ -1,0 +1,36 @@
+{
+    "RandomForestRegressor": {
+        "class_path": "sklearn.ensemble.RandomForestRegressor",
+        "parameters": {
+            "n_estimators": [200, 300, 400],
+            "max_depth": [10, 20, 30, null],
+            "min_samples_split": [2, 5, 10],
+            "min_samples_leaf": [1, 2, 4],
+            "max_features": ["sqrt", 0.3, 0.5],
+            "bootstrap": [true, false]
+        },
+        "scale": 0
+    },
+    "SVR": {
+        "class_path": "sklearn.svm.SVR",
+        "parameters": {
+            "SVR__C": [0.01, 0.1, 1, 10, 100, 1000],
+            "SVR__gamma": ["scale", "auto", 0.001, 0.01, 0.1, 1],
+            "SVR__epsilon": [0.01, 0.1, 0.2, 0.5, 1.0],
+            "SVR__kernel": ["linear", "rbf", "poly"],
+            "SVR__degree": [2, 3, 4]
+        },
+        "scale": 1
+    },
+    "KernelRidge": {
+        "class_path": "sklearn.kernel_ridge.KernelRidge",
+        "parameters": {
+            "KernelRidge__kernel": ["linear","laplacian","rbf", "poly", "sigmoid"],
+            "KernelRidge__alpha": [0.001, 0.01, 0.1, 1.0, 10.0, 100.0, 1000.0],
+            "KernelRidge__gamma": [0.001, 0.01, 0.1, 1.0, 10.0, "scale", "auto"],
+            "KernelRidge__degree": [2, 3, 4],
+            "KernelRidge__coef0": [0.0, 0.5, 1.0, 2.0]
+        },
+        "scale": 1
+    }
+}

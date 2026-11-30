@@ -1,0 +1,36 @@
+{
+    "RandomForestRegressor": {
+        "scale": 0,
+        "best_params": {
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "n_estimators": 200
+        },
+        "MAE": 0.21377297701120437,
+        "RMSE": 0.26305889754116163,
+        "R2": 0.8979089877461836
+    },
+    "SVR": {
+        "scale": 1,
+        "best_params": {
+            "SVR__C": 5,
+            "SVR__epsilon": 0.1,
+            "SVR__gamma": 0.001,
+            "SVR__kernel": "rbf"
+        },
+        "MAE": 0.09806910057256149,
+        "RMSE": 0.09866496211034143,
+        "R2": 0.985638247919165
+    },
+    "KernelRidge": {
+        "scale": 1,
+        "best_params": {
+            "KernelRidge__alpha": 0.01,
+            "KernelRidge__gamma": 0.01,
+            "KernelRidge__kernel": "laplacian"
+        },
+        "MAE": 0.02465604224498487,
+        "RMSE": 0.02643052931298808,
+        "R2": 0.9989693926393731
+    }
+}

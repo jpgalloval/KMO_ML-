@@ -1,0 +1,16 @@
+{
+    "XGBRegressor": {
+        "parameters": {
+            "max_depth": [3, 4, 5],
+            "min_child_weight": [3, 5, 7],
+            "learning_rate": [0.01, 0.05, 0.1],
+            "n_estimators": [200, 300, 400],
+            "subsample": [0.7, 0.8],
+            "colsample_bytree": [0.2, 0.3, 0.4],
+            "reg_alpha": [0.1, 0.5, 1],
+            "reg_lambda": [0.1, 0.5, 1],
+            "gamma": [0, 0.1, 0.2]        
+        },
+        "scale": 0
+    }
+}
